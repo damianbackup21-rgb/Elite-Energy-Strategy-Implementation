@@ -1,0 +1,192 @@
+.main {
+  min-height: 100vh;
+  background: #080C12;
+  padding-bottom: 80px;
+}
+
+.header {
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  background: rgba(8, 12, 18, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #F0F4F8;
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #00C896, #0A4B6E);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #00C896;
+}
+
+.content {
+  padding-top: 48px;
+}
+
+.welcomeBox {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.title {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 800;
+  color: #F0F4F8;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #94A3B8;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.mainResults {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  background: #141F2C;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.cardGold {
+  background: linear-gradient(135deg, rgba(245, 158, 11, 0.05), #141F2C);
+  border-color: rgba(245, 158, 11, 0.2);
+}
+
+.cardAccent {
+  background: linear-gradient(135deg, rgba(0, 200, 150, 0.05), #141F2C);
+  border-color: rgba(0, 200, 150, 0.2);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.cardHeader h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #F0F4F8;
+}
+
+.bigNumber {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(40px, 5vw, 56px);
+  font-weight: 800;
+  line-height: 1;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+}
+
+.detailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  color: #94A3B8;
+}
+
+.detailRow strong {
+  color: #F0F4F8;
+  font-weight: 600;
+}
+
+.sidebarTitle {
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #F0F4F8;
+  margin-bottom: 24px;
+}
+
+.stepItem {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.stepNum {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(0,200,150,0.15);
+  color: #00C896;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.stepItem h4 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #F0F4F8;
+  margin-bottom: 4px;
+}
+
+.stepItem p {
+  font-size: 13px;
+  color: #94A3B8;
+  line-height: 1.5;
+}
+
+.fullBtn {
+  width: 100%;
+  margin-top: 8px;
+}

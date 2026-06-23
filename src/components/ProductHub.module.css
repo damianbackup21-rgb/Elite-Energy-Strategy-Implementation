@@ -1,0 +1,214 @@
+.section {
+  background: #080C12;
+  position: relative;
+}
+
+.section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,200,150,0.3), transparent);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+@media (max-width: 1100px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+}
+
+.card {
+  background: #141F2C;
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 20px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--accent);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255,255,255,0.12);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.featured {
+  border-color: rgba(0,200,150,0.25) !important;
+  background: linear-gradient(160deg, #141F2C 0%, #0F1E2E 100%);
+  box-shadow: 0 0 0 1px rgba(0,200,150,0.1), 0 8px 40px rgba(0,200,150,0.08);
+}
+
+.featured::before {
+  opacity: 1 !important;
+  background: linear-gradient(90deg, transparent, #00C896, transparent);
+  height: 1px;
+}
+
+.featuredBadge {
+  position: absolute;
+  top: 20px; right: 20px;
+  background: rgba(0,200,150,0.15);
+  border: 1px solid rgba(0,200,150,0.3);
+  color: #00C896;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 100px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.iconWrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cardMeta {}
+
+.cardLabel {
+  font-family: 'Outfit', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #F0F4F8;
+  margin-bottom: 2px;
+}
+
+.cardTagline {
+  font-size: 13px;
+  color: #4B5E73;
+  font-weight: 500;
+}
+
+.cardDesc {
+  font-size: 14px;
+  color: #94A3B8;
+  line-height: 1.65;
+  flex: 1;
+}
+
+.highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.highlight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+.cardStats {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: rgba(0,0,0,0.25);
+  border-radius: 12px;
+}
+
+.cardStat {
+  flex: 1;
+  text-align: center;
+}
+
+.cardStatLabel {
+  font-size: 11px;
+  color: #4B5E73;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cardStatValue {
+  font-family: 'Outfit', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #F0F4F8;
+}
+
+.cardStatDivider {
+  width: 1px;
+  height: 32px;
+  background: rgba(255,255,255,0.06);
+}
+
+.cardCta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 18px;
+  border: 1px solid;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #F0F4F8;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+  transition: all 0.2s;
+}
+
+.cardCta:hover {
+  transform: translateX(3px);
+}
+
+.bottomCta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 28px;
+  background: rgba(15,25,35,0.8);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 16px;
+  flex-wrap: wrap;
+}
+
+.bottomCta p {
+  font-size: 16px;
+  color: #94A3B8;
+}
